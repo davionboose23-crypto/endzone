@@ -7,12 +7,12 @@
      "25to35": 1.0627059332637554,
      "35to50": 0.8674772353578876,
      "50plus": 1.08,
-     "lt15": 1.0900714724620808
+     "lt15": 1.038026041454667
     },
     "basis": [
      {
       "applied": true,
-      "prospective": 98,
+      "prospective": 131,
       "reconstructed": 0,
       "week": 12
      },
@@ -31,62 +31,62 @@
     ],
     "label": "Learned from finished games, from the last three weeks",
     "spot": {
-     "r1": 1.0654842589415867,
-     "r2": 0.9442708434491012,
-     "r3": 1.2314863684379205,
-     "t1": 0.9529920741372825,
-     "t2": 0.922687671511896,
-     "t3": 1.1199145390569727
+     "r1": 1.0469057191674465,
+     "r2": 0.937218990325297,
+     "r3": 1.230021492256707,
+     "t1": 0.9422047830480865,
+     "t2": 0.9125608435464864,
+     "t3": 1.1103597677424688
     },
     "vol": {
-     "passYd": 1.0096526475371663,
+     "passYd": 0.9840141788706976,
      "rec": 0.9919093772126512,
-     "recYd": 0.9893165351104489,
-     "rushYd": 1.044896481226534
+     "recYd": 0.984634958788064,
+     "rushYd": 1.0337548711306894
     }
    },
    "describe": [
     "Learned from finished games, from the last three weeks",
-    "rushYd: +4%",
+    "rushYd: +3%",
     "rec: -1%",
-    "recYd: -1%",
-    "passYd: +1%",
-    "lt15 chances: +9%",
+    "recYd: -2%",
+    "passYd: -2%",
+    "lt15 chances: +4%",
     "15to25 chances: -11%",
     "25to35 chances: +6%",
     "35to50 chances: -13%",
     "50plus chances: +8%",
-    "r1 spot: +7%",
+    "r1 spot: +5%",
     "r2 spot: -6%",
     "r3 spot: +23%",
-    "t1 spot: -5%",
-    "t2 spot: -8%",
-    "t3 spot: +12%"
+    "t1 spot: -6%",
+    "t2 spot: -9%",
+    "t3 spot: +11%"
    ],
    "drivesPromotion": {
     "metrics": {
-     "brierDiff": -0.00141147765050745,
+     "brierDiff": -0.0013883746253859845,
      "challenger": {
-      "brier": 0.11026891527093581,
-      "ece": 0.012242857142857154,
-      "logLoss": 0.35966952579006906
+      "brier": 0.10889136624622799,
+      "ece": 0.011287929993965004,
+      "logLoss": 0.3557962657896061
      },
      "champion": {
-      "brier": 0.1116792089162561,
-      "ece": 0.020800000000000096,
-      "logLoss": 0.36331432054683227
+      "brier": 0.11027158051297518,
+      "ece": 0.01971822570911295,
+      "logLoss": 0.35932387485492645
      },
-     "games": 61,
+     "games": 62,
      "interval": [
-      -0.002793902999469239,
-      -0.000029052301545660734
+      -0.002736515380081915,
+      -0.00004023387069005432
      ],
-     "paired": 1624,
+     "paired": 1657,
      "protected": {
       "contributors": {
-       "challenger": 0.16608739394957966,
-       "champion": 0.168867711272509,
-       "n": 833
+       "challenger": 0.1648916024321132,
+       "champion": 0.16762596409681227,
+       "n": 847
       },
       "highTd": {
        "challenger": 0.21001253615384619,
@@ -95,16 +95,16 @@
        "note": "Fewer than 80: tolerance check not decisive."
       },
       "teamCalls": {
-       "challenger": 0.21972964815126045,
-       "champion": 0.2217770245378152,
-       "n": 119
+       "challenger": 0.2191553460330578,
+       "champion": 0.22116888148760339,
+       "n": 121
       }
      }
     },
     "monitor": {
-     "games": 61,
+     "games": 62,
      "moved": 0,
-     "n": 1624,
+     "n": 1657,
      "withDrives_vs_blend": {
       "dBrier": 0,
       "dBrierCI": [
@@ -116,22 +116,22 @@
        0,
        0
       ],
-      "games": 61,
-      "n": 1624
+      "games": 62,
+      "n": 1657
      },
      "withDrives_vs_model": {
-      "dBrier": -1.41,
+      "dBrier": -1.38,
       "dBrierCI": [
-       -2.747,
-       -0.063
+       -2.614,
+       -0.133
       ],
-      "dLogLoss": -3.645,
+      "dLogLoss": -3.528,
       "dLogLossCI": [
-       -8.263,
-       0.398
+       -8.028,
+       0.358
       ],
-      "games": 61,
-      "n": 1624
+      "games": 62,
+      "n": 1657
      }
     },
     "promote": true,
@@ -148,13 +148,13 @@
   "steps": [
    "lessons for weeks 1,2,3,4,5,6,7,8,9,10,11,12",
    "saved 14 pregame frames, 0 skipped",
-   "outcomes inserted 0, revised 0, unchanged 2808",
+   "outcomes inserted 0, revised 0, unchanged 2846",
    "validation updated"
   ],
   "week": 13
  },
- "finished_at": "2026-11-27T06:10:35.681Z",
+ "finished_at": "2026-11-29T20:34:04.081Z",
  "kind": "refresh",
- "started_at": "2026-11-27T06:10:27.955Z",
+ "started_at": "2026-11-29T20:33:56.616Z",
  "status": "success"
 }
