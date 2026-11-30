@@ -3,16 +3,16 @@
   "learned": {
    "active": {
     "band": {
-     "15to25": 0.912407195710995,
-     "25to35": 1.0465982364767175,
+     "15to25": 0.8995412373770674,
+     "25to35": 1.03021813767639,
      "35to50": 0.83735402580065,
      "50plus": 1.08,
-     "lt15": 1.0870947585974862
+     "lt15": 1.1048091373609858
     },
     "basis": [
      {
       "applied": true,
-      "prospective": 357,
+      "prospective": 382,
       "reconstructed": 0,
       "week": 12
      },
@@ -39,19 +39,20 @@
      "t3": 1.1102833072588831
     },
     "vol": {
-     "passYd": 1.009307835931881,
-     "rec": 0.998916244569107,
-     "recYd": 1.003126099651902,
-     "rushYd": 1.044896481226534
+     "passYd": 1.0088738810264213,
+     "rec": 0.9997047056722151,
+     "recYd": 1.005197923416767,
+     "rushYd": 1.0427168064369259
     }
    },
    "describe": [
     "Learned from finished games, from the last three weeks",
     "rushYd: +4%",
+    "recYd: +1%",
     "passYd: +1%",
-    "lt15 chances: +9%",
-    "15to25 chances: -9%",
-    "25to35 chances: +5%",
+    "lt15 chances: +10%",
+    "15to25 chances: -10%",
+    "25to35 chances: +3%",
     "35to50 chances: -16%",
     "50plus chances: +8%",
     "r1 spot: +11%",
@@ -63,45 +64,45 @@
    ],
    "drivesPromotion": {
     "metrics": {
-     "brierDiff": -0.0012123834756891695,
+     "brierDiff": -0.0011955448163045977,
      "challenger": {
-      "brier": 0.10945589585236316,
-      "ece": 0.009485448751991504,
-      "logLoss": 0.356909820279642
+      "brier": 0.10922512594863722,
+      "ece": 0.009523218029350113,
+      "logLoss": 0.356375282486279
      },
      "champion": {
-      "brier": 0.1106704550876261,
-      "ece": 0.016549920339883253,
-      "logLoss": 0.36001404132119047
+      "brier": 0.1104237711477987,
+      "ece": 0.01731996855345921,
+      "logLoss": 0.35943882977204195
      },
-     "games": 71,
+     "games": 72,
      "interval": [
-      -0.002393379855656183,
-      -0.00003138709572215624
+      -0.0023604905553372448,
+      -0.00003059907727195085
      ],
-     "paired": 1883,
+     "paired": 1908,
      "protected": {
       "contributors": {
-       "challenger": 0.16767719015576313,
-       "champion": 0.17008217907580478,
-       "n": 963
+       "challenger": 0.16710169012307677,
+       "champion": 0.16947707917948712,
+       "n": 975
       },
       "highTd": {
-       "challenger": 0.20642632363636368,
-       "champion": 0.21199435886363635,
-       "n": 88
+       "challenger": 0.20530964100000004,
+       "champion": 0.21075394211111106,
+       "n": 90
       },
       "teamCalls": {
-       "challenger": 0.22207383333333328,
-       "champion": 0.22383932456521743,
-       "n": 138
+       "challenger": 0.22113243007142852,
+       "champion": 0.22287270000000006,
+       "n": 140
       }
      }
     },
     "monitor": {
-     "games": 71,
+     "games": 72,
      "moved": 0,
-     "n": 1883,
+     "n": 1908,
      "withDrives_vs_blend": {
       "dBrier": 0,
       "dBrierCI": [
@@ -113,22 +114,22 @@
        0,
        0
       ],
-      "games": 71,
-      "n": 1883
+      "games": 72,
+      "n": 1908
      },
      "withDrives_vs_model": {
-      "dBrier": -1.215,
+      "dBrier": -1.199,
       "dBrierCI": [
-       -2.517,
-       -0.087
+       -2.516,
+       0.039
       ],
-      "dLogLoss": -3.104,
+      "dLogLoss": -3.064,
       "dLogLossCI": [
-       -7.058,
-       0.415
+       -7.02,
+       0.902
       ],
-      "games": 71,
-      "n": 1883
+      "games": 72,
+      "n": 1908
      }
     },
     "promote": true,
@@ -145,13 +146,13 @@
   "steps": [
    "lessons for weeks 1,2,3,4,5,6,7,8,9,10,11,12",
    "saved 14 pregame frames, 0 skipped",
-   "outcomes inserted 0, revised 0, unchanged 3138",
+   "outcomes inserted 0, revised 0, unchanged 3170",
    "validation updated"
   ],
   "week": 13
  },
- "finished_at": "2026-11-30T03:40:38.576Z",
+ "finished_at": "2026-11-30T04:50:21.142Z",
  "kind": "refresh",
- "started_at": "2026-11-30T03:40:32.308Z",
+ "started_at": "2026-11-30T04:50:14.317Z",
  "status": "success"
 }
