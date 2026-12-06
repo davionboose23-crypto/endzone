@@ -7,12 +7,12 @@
      "25to35": 0.9953199641587966,
      "35to50": 0.8206873591339834,
      "50plus": 1.0533333333333335,
-     "lt15": 1.046324302210403
+     "lt15": 1.0421058053998313
     },
     "basis": [
      {
       "applied": true,
-      "prospective": 25,
+      "prospective": 27,
       "reconstructed": 0,
       "week": 13
      },
@@ -31,25 +31,26 @@
     ],
     "label": "Learned from finished games, from the last three weeks",
     "spot": {
-     "r1": 1.0797142726518982,
-     "r2": 0.9506769030609471,
-     "r3": 1.1874536000866416,
+     "r1": 1.0795405770717825,
+     "r2": 0.9505963354321576,
+     "r3": 1.1873510527383904,
      "t1": 0.9205760561380787,
      "t2": 1.0013400935573566,
      "t3": 1.0576745933632357
     },
     "vol": {
-     "passYd": 0.9996989921850997,
+     "passYd": 0.9942261382242682,
      "rec": 0.9969426860023924,
      "recYd": 0.990545778604662,
-     "rushYd": 1.0311202364934904
+     "rushYd": 1.0292008152299967
     }
    },
    "describe": [
     "Learned from finished games, from the last three weeks",
     "rushYd: +3%",
     "recYd: -1%",
-    "lt15 chances: +5%",
+    "passYd: -1%",
+    "lt15 chances: +4%",
     "15to25 chances: -16%",
     "35to50 chances: -18%",
     "50plus chances: +5%",
@@ -63,21 +64,21 @@
     "metrics": {
      "brierDiff": -0.0011632327942423114,
      "challenger": {
-      "brier": 0.10789924086582266,
-      "ece": 0.01021645569620255,
-      "logLoss": 0.3531083552033663
+      "brier": 0.10779103277693462,
+      "ece": 0.010179969650986366,
+      "logLoss": 0.3527777760397398
      },
      "champion": {
-      "brier": 0.10905722316455689,
-      "ece": 0.017487139240506402,
-      "logLoss": 0.3560679745558908
+      "brier": 0.10894784362164889,
+      "ece": 0.01744329792615081,
+      "logLoss": 0.35573440134132595
      },
      "games": 74,
      "interval": [
       -0.0022973502087111877,
       -0.000029115379773435052
      ],
-     "paired": 1975,
+     "paired": 1977,
      "protected": {
       "contributors": {
        "challenger": 0.16524044711864386,
@@ -99,7 +100,7 @@
     "monitor": {
      "games": 74,
      "moved": 0,
-     "n": 1975,
+     "n": 1977,
      "withDrives_vs_blend": {
       "dBrier": 0,
       "dBrierCI": [
@@ -112,21 +113,21 @@
        0
       ],
       "games": 74,
-      "n": 1975
+      "n": 1977
      },
      "withDrives_vs_model": {
-      "dBrier": -1.158,
+      "dBrier": -1.157,
       "dBrierCI": [
-       -2.259,
+       -2.252,
        -0.11
       ],
-      "dLogLoss": -2.96,
+      "dLogLoss": -2.957,
       "dLogLossCI": [
-       -6.291,
+       -6.284,
        0.158
       ],
       "games": 74,
-      "n": 1975
+      "n": 1977
      }
     },
     "promote": true,
@@ -142,14 +143,14 @@
   "season": 2026,
   "steps": [
    "lessons for weeks 1,2,3,4,5,6,7,8,9,10,11,12,13",
-   "saved 3 pregame frames, 12 skipped",
+   "saved 15 pregame frames, 0 skipped",
    "outcomes inserted 0, revised 0, unchanged 3238",
    "validation updated"
   ],
   "week": 14
  },
- "finished_at": "2026-12-04T12:25:58.648Z",
+ "finished_at": "2026-12-06T15:34:29.680Z",
  "kind": "refresh",
- "started_at": "2026-12-04T12:25:50.484Z",
+ "started_at": "2026-12-06T15:34:19.260Z",
  "status": "success"
 }
