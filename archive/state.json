@@ -3213,45 +3213,45 @@
  ],
  "drivesPromotion": {
   "metrics": {
-   "brierDiff": -0.0008439139879797161,
+   "brierDiff": -0.0008357206482905926,
    "challenger": {
-    "brier": 0.1094868856499451,
-    "ece": 0.011207433174661307,
-    "logLoss": 0.35627699555884224
+    "brier": 0.11008572572413798,
+    "ece": 0.01168482758620691,
+    "logLoss": 0.35812736979793797
    },
    "champion": {
-    "brier": 0.1103243133467595,
-    "ece": 0.01484346393262545,
-    "logLoss": 0.3584173281187968
+    "brier": 0.11091585822504547,
+    "ece": 0.015289183303085327,
+    "logLoss": 0.3602490569925789
    },
-   "games": 102,
+   "games": 103,
    "interval": [
-    -0.0016713792066848333,
-    -0.000016448769274598953
+    -0.0016552701939240694,
+    -0.000016171102657115818
    ],
-   "paired": 2731,
+   "paired": 2755,
    "protected": {
     "contributors": {
-     "challenger": 0.17037331173535766,
-     "champion": 0.17204793525668818,
-     "n": 1383
+     "challenger": 0.17033631517882658,
+     "champion": 0.1719929706366235,
+     "n": 1398
     },
     "highTd": {
-     "challenger": 0.20534137133333333,
-     "champion": 0.20897090540740734,
-     "n": 135
+     "challenger": 0.20400183801470587,
+     "champion": 0.20760468433823523,
+     "n": 136
     },
     "teamCalls": {
-     "challenger": 0.22547558326633163,
-     "champion": 0.22669989376884422,
-     "n": 199
+     "challenger": 0.22406570104477608,
+     "champion": 0.22527782935323382,
+     "n": 201
     }
    }
   },
   "monitor": {
-   "games": 102,
+   "games": 103,
    "moved": 0,
-   "n": 2731,
+   "n": 2755,
    "withDrives_vs_blend": {
     "dBrier": 0,
     "dBrierCI": [
@@ -3263,22 +3263,22 @@
      0,
      0
     ],
-    "games": 102,
-    "n": 2731
+    "games": 103,
+    "n": 2755
    },
    "withDrives_vs_model": {
-    "dBrier": -0.837,
+    "dBrier": -0.83,
     "dBrierCI": [
-     -1.672,
-     0.016
+     -1.643,
+     0.019
     ],
-    "dLogLoss": -2.14,
+    "dLogLoss": -2.122,
     "dLogLossCI": [
-     -4.926,
-     0.292
+     -4.648,
+     0.361
     ],
-    "games": 102,
-    "n": 2731
+    "games": 103,
+    "n": 2755
    }
   },
   "promote": true,
@@ -3299,7 +3299,7 @@
      "modelVersion": "endzone-4.6.0",
      "reason": null,
      "status": "blend3",
-     "trainingCount": 5573,
+     "trainingCount": 5593,
      "usage": {
       "builtAt": "2026-12-18T01:53:45.834Z",
       "players": 830,
@@ -3311,9 +3311,9 @@
      }
     },
     "drivesMonitor": {
-     "games": 102,
+     "games": 103,
      "moved": 0,
-     "n": 2731,
+     "n": 2755,
      "withDrives_vs_blend": {
       "dBrier": 0,
       "dBrierCI": [
@@ -3325,58 +3325,58 @@
        0,
        0
       ],
-      "games": 102,
-      "n": 2731
+      "games": 103,
+      "n": 2755
      },
      "withDrives_vs_model": {
-      "dBrier": -0.837,
+      "dBrier": -0.83,
       "dBrierCI": [
-       -1.672,
-       0.016
+       -1.643,
+       0.019
       ],
-      "dLogLoss": -2.14,
+      "dLogLoss": -2.122,
       "dLogLossCI": [
-       -4.926,
-       0.292
+       -4.648,
+       0.361
       ],
-      "games": 102,
-      "n": 2731
+      "games": 103,
+      "n": 2755
      }
     },
     "drivesPromotion": {
      "metrics": {
-      "brierDiff": -0.0008439139879797161,
+      "brierDiff": -0.0008357206482905926,
       "challenger": {
-       "brier": 0.1094868856499451,
-       "ece": 0.011207433174661307,
-       "logLoss": 0.35627699555884224
+       "brier": 0.11008572572413798,
+       "ece": 0.01168482758620691,
+       "logLoss": 0.35812736979793797
       },
       "champion": {
-       "brier": 0.1103243133467595,
-       "ece": 0.01484346393262545,
-       "logLoss": 0.3584173281187968
+       "brier": 0.11091585822504547,
+       "ece": 0.015289183303085327,
+       "logLoss": 0.3602490569925789
       },
-      "games": 102,
+      "games": 103,
       "interval": [
-       -0.0016713792066848333,
-       -0.000016448769274598953
+       -0.0016552701939240694,
+       -0.000016171102657115818
       ],
-      "paired": 2731,
+      "paired": 2755,
       "protected": {
        "contributors": {
-        "challenger": 0.17037331173535766,
-        "champion": 0.17204793525668818,
-        "n": 1383
+        "challenger": 0.17033631517882658,
+        "champion": 0.1719929706366235,
+        "n": 1398
        },
        "highTd": {
-        "challenger": 0.20534137133333333,
-        "champion": 0.20897090540740734,
-        "n": 135
+        "challenger": 0.20400183801470587,
+        "champion": 0.20760468433823523,
+        "n": 136
        },
        "teamCalls": {
-        "challenger": 0.22547558326633163,
-        "champion": 0.22669989376884422,
-        "n": 199
+        "challenger": 0.22406570104477608,
+        "champion": 0.22527782935323382,
+        "n": 201
        }
       }
      },
@@ -3388,287 +3388,287 @@
     "monitor": {
      "live": {
       "label": "prospective endzone-4.6.0 snapshots (counts toward the gate)",
-      "n": 2552,
+      "n": 2574,
       "slices": {
        "all": {
-        "actual": 0.1791,
+        "actual": 0.1799,
         "challenger": {
-         "brier": 0.1262,
-         "logLoss": 0.403,
-         "mean": 0.1649
+         "brier": 0.1268,
+         "logLoss": 0.4049,
+         "mean": 0.1651
         },
-        "games": 114,
+        "games": 115,
         "model": {
-         "brier": 0.1271,
-         "logLoss": 0.4058,
-         "mean": 0.1618
+         "brier": 0.1277,
+         "logLoss": 0.4076,
+         "mean": 0.1621
         },
-        "n": 2552,
+        "n": 2574,
         "name": "All players",
         "sleeper": {
-         "brier": 0.1276,
-         "logLoss": 0.4088,
-         "mean": 0.1727
+         "brier": 0.1282,
+         "logLoss": 0.4108,
+         "mean": 0.1729
         },
         "vsModel": {
-         "dBrier": -0.96,
+         "dBrier": -0.95,
          "dBrierCI": [
-          -1.98,
-          -0.06
+          -1.9,
+          -0.01
          ],
-         "dLogLoss": -2.72,
+         "dLogLoss": -2.69,
          "dLogLossCI": [
-          -5.94,
-          -0.16
+          -5.75,
+          0.13
          ]
         },
         "vsSleeper": {
-         "dBrier": -1.38,
+         "dBrier": -1.44,
          "dBrierCI": [
-          -2.74,
-          -0.03
+          -2.77,
+          -0.13
          ],
-         "dLogLoss": -5.76,
+         "dLogLoss": -5.9,
          "dLogLossCI": [
-          -9.9,
-          -1.59
+          -9.41,
+          -2.26
          ]
         }
        },
        "fav7": {
-        "actual": 0.2515,
+        "actual": 0.2543,
         "challenger": {
-         "brier": 0.161,
-         "logLoss": 0.4917,
-         "mean": 0.1947
+         "brier": 0.1617,
+         "logLoss": 0.4929,
+         "mean": 0.1958
         },
-        "games": 29,
+        "games": 30,
         "model": {
-         "brier": 0.1623,
-         "logLoss": 0.4977,
-         "mean": 0.1937
+         "brier": 0.1629,
+         "logLoss": 0.4986,
+         "mean": 0.1949
         },
-        "n": 338,
+        "n": 350,
         "name": "Favored by 7+",
         "sleeper": {
-         "brier": 0.1603,
-         "logLoss": 0.4944,
-         "mean": 0.1957
+         "brier": 0.1613,
+         "logLoss": 0.4975,
+         "mean": 0.1962
         },
         "vsModel": {
-         "dBrier": -1.29,
+         "dBrier": -1.24,
          "dBrierCI": [
-          -4.53,
-          1.74
+          -4.33,
+          1.83
          ],
-         "dLogLoss": -5.97,
+         "dLogLoss": -5.76,
          "dLogLossCI": [
-          -15.24,
-          2.1
+          -14.82,
+          2.4
          ]
         },
         "vsSleeper": {
-         "dBrier": 0.71,
+         "dBrier": 0.33,
          "dBrierCI": [
-          -3.63,
-          5.31
+          -5.1,
+          5.39
          ],
-         "dLogLoss": -2.74,
+         "dLogLoss": -4.61,
          "dLogLossCI": [
-          -16.08,
-          9.99
+          -21.55,
+          9.17
          ]
         }
        },
        "gl1535": {
-        "actual": 0.2675,
+        "actual": 0.2658,
         "challenger": {
-         "brier": 0.1814,
-         "logLoss": 0.5445,
-         "mean": 0.2173
+         "brier": 0.1804,
+         "logLoss": 0.5421,
+         "mean": 0.2169
         },
-        "games": 95,
+        "games": 96,
         "model": {
-         "brier": 0.1798,
-         "logLoss": 0.5396,
-         "mean": 0.2244
+         "brier": 0.1788,
+         "logLoss": 0.5372,
+         "mean": 0.2239
         },
-        "n": 157,
+        "n": 158,
         "name": "Goal-line share 15–35%",
         "sleeper": {
-         "brier": 0.1856,
-         "logLoss": 0.5559,
-         "mean": 0.2229
+         "brier": 0.1846,
+         "logLoss": 0.5536,
+         "mean": 0.2225
         },
         "vsModel": {
-         "dBrier": 1.64,
+         "dBrier": 1.62,
          "dBrierCI": [
-          -2.9,
-          6.91
+          -3.11,
+          6.89
          ],
-         "dLogLoss": 4.91,
+         "dLogLoss": 4.88,
          "dLogLossCI": [
-          -7.91,
-          21.67
+          -8.74,
+          19.83
          ]
         },
         "vsSleeper": {
          "dBrier": -4.14,
          "dBrierCI": [
-          -11.33,
-          2.22
+          -9.78,
+          2.58
          ],
-         "dLogLoss": -11.46,
+         "dLogLoss": -11.48,
          "dLogLossCI": [
-          -32.01,
-          5.2
+          -30.78,
+          7.18
          ]
         }
        },
        "implied275": {
-        "actual": 0.2492,
+        "actual": 0.2523,
         "challenger": {
-         "brier": 0.153,
-         "logLoss": 0.4678,
-         "mean": 0.21
+         "brier": 0.154,
+         "logLoss": 0.4699,
+         "mean": 0.2107
         },
-        "games": 28,
+        "games": 29,
         "model": {
-         "brier": 0.1575,
-         "logLoss": 0.4801,
-         "mean": 0.2044
+         "brier": 0.1583,
+         "logLoss": 0.4818,
+         "mean": 0.2053
         },
-        "n": 317,
+        "n": 329,
         "name": "Implied team total 27.5+",
         "sleeper": {
-         "brier": 0.1509,
-         "logLoss": 0.4664,
-         "mean": 0.2072
+         "brier": 0.1523,
+         "logLoss": 0.4707,
+         "mean": 0.2074
         },
         "vsModel": {
-         "dBrier": -4.45,
+         "dBrier": -4.29,
          "dBrierCI": [
-          -8.02,
-          -1.02
+          -7.48,
+          -1.23
          ],
-         "dLogLoss": -12.27,
+         "dLogLoss": -11.82,
          "dLogLossCI": [
-          -21.26,
-          -2.46
+          -21.53,
+          -2.77
          ]
         },
         "vsSleeper": {
-         "dBrier": 2.09,
+         "dBrier": 1.65,
          "dBrierCI": [
-          -2.06,
-          6.32
+          -2.96,
+          5.64
          ],
-         "dLogLoss": 1.43,
+         "dLogLoss": -0.72,
          "dLogLossCI": [
-          -10.9,
-          12.49
+          -12.46,
+          10.34
          ]
         }
        },
        "runQb": {
-        "actual": 0.1667,
+        "actual": 0.1613,
         "challenger": {
-         "brier": 0.1328,
-         "logLoss": 0.4379,
-         "mean": 0.2042
+         "brier": 0.1297,
+         "logLoss": 0.4305,
+         "mean": 0.2036
         },
-        "games": 54,
+        "games": 55,
         "model": {
-         "brier": 0.1343,
-         "logLoss": 0.4429,
-         "mean": 0.2016
+         "brier": 0.1311,
+         "logLoss": 0.4353,
+         "mean": 0.2011
         },
-        "n": 60,
+        "n": 62,
         "name": "Running QBs (3.5+ projected carries)",
         "sleeper": {
-         "brier": 0.1431,
-         "logLoss": 0.4621,
-         "mean": 0.2279
+         "brier": 0.1393,
+         "logLoss": 0.453,
+         "mean": 0.2259
         },
         "vsModel": {
-         "dBrier": -1.43,
+         "dBrier": -1.39,
          "dBrierCI": [
-          -4.87,
-          1.42
+          -4.27,
+          1.43
          ],
-         "dLogLoss": -4.98,
+         "dLogLoss": -4.82,
          "dLogLossCI": [
-          -14.94,
-          3.62
+          -13.4,
+          4.76
          ]
         },
         "vsSleeper": {
-         "dBrier": -10.21,
+         "dBrier": -9.59,
          "dBrierCI": [
-          -21.61,
-          0.26
+          -20.5,
+          -0.12
          ],
-         "dLogLoss": -24.18,
+         "dLogLoss": -22.5,
          "dLogLossCI": [
-          -51.16,
-          0.99
+          -48.99,
+          0.42
          ]
         }
        },
        "te1": {
-        "actual": 0.216,
+        "actual": 0.2186,
         "challenger": {
-         "brier": 0.162,
-         "logLoss": 0.5004,
-         "mean": 0.2313
+         "brier": 0.1623,
+         "logLoss": 0.5008,
+         "mean": 0.2315
         },
-        "games": 113,
+        "games": 114,
         "model": {
-         "brier": 0.1618,
-         "logLoss": 0.4984,
-         "mean": 0.2229
+         "brier": 0.1621,
+         "logLoss": 0.4987,
+         "mean": 0.2233
         },
-        "n": 213,
+        "n": 215,
         "name": "TE1s",
         "sleeper": {
-         "brier": 0.1619,
-         "logLoss": 0.5004,
-         "mean": 0.242
+         "brier": 0.1621,
+         "logLoss": 0.5006,
+         "mean": 0.2424
         },
         "vsModel": {
          "dBrier": 0.18,
          "dBrierCI": [
-          -3.33,
-          3.83
+          -3.59,
+          4.39
          ],
-         "dLogLoss": 2.03,
+         "dLogLoss": 2.01,
          "dLogLossCI": [
-          -7.31,
-          11.15
+          -8.1,
+          13
          ]
         },
         "vsSleeper": {
-         "dBrier": 0.14,
+         "dBrier": 0.26,
          "dBrierCI": [
-          -5.16,
-          5.54
+          -5.75,
+          5.86
          ],
-         "dLogLoss": -0.05,
+         "dLogLoss": 0.15,
          "dLogLossCI": [
-          -15.13,
-          13.73
+          -15.33,
+          14.99
          ]
         }
        }
       },
       "teGap": {
        "flagged": false,
-       "gapBlendPts": 1.53,
-       "gapModelPts": 0.69,
-       "gapSleeperPts": 2.6,
-       "n": 213,
+       "gapBlendPts": 1.29,
+       "gapModelPts": 0.47,
+       "gapSleeperPts": 2.38,
+       "n": 215,
        "provisional": false,
-       "reason": "TE1 gap closed or small: blend 1.53 pts vs actual (model 0.69)"
+       "reason": "TE1 gap closed or small: blend 1.29 pts vs actual (model 0.47)"
       }
      },
      "retroWeeks": [
@@ -3677,324 +3677,324 @@
      ],
      "withBackfill": {
       "label": "all frozen snapshots; weeks before 4.6.0 scored with a walk-forward backfilled blend",
-      "n": 2869,
+      "n": 2891,
       "slices": {
        "all": {
-        "actual": 0.1781,
+        "actual": 0.1788,
         "challenger": {
-         "brier": 0.1265,
-         "logLoss": 0.4039,
-         "mean": 0.1657
+         "brier": 0.127,
+         "logLoss": 0.4055,
+         "mean": 0.1659
         },
-        "games": 128,
+        "games": 129,
         "model": {
-         "brier": 0.1274,
-         "logLoss": 0.4065,
-         "mean": 0.1625
+         "brier": 0.1279,
+         "logLoss": 0.4081,
+         "mean": 0.1628
         },
-        "n": 2869,
+        "n": 2891,
         "name": "All players",
         "sleeper": {
-         "brier": 0.128,
-         "logLoss": 0.41,
-         "mean": 0.1735
+         "brier": 0.1286,
+         "logLoss": 0.4118,
+         "mean": 0.1736
         },
         "vsModel": {
-         "dBrier": -0.91,
+         "dBrier": -0.9,
          "dBrierCI": [
-          -1.89,
-          -0.04
+          -1.9,
+          0.08
          ],
-         "dLogLoss": -2.63,
+         "dLogLoss": -2.61,
          "dLogLossCI": [
-          -5.36,
-          0.13
+          -5.47,
+          0.47
          ]
         },
         "vsSleeper": {
-         "dBrier": -1.55,
+         "dBrier": -1.59,
          "dBrierCI": [
-          -2.87,
-          -0.29
+          -2.78,
+          -0.34
          ],
-         "dLogLoss": -6.15,
+         "dLogLoss": -6.27,
          "dLogLossCI": [
-          -10.07,
-          -2.81
+          -9.66,
+          -2.51
          ]
         }
        },
        "fav7": {
-        "actual": 0.2428,
+        "actual": 0.2456,
         "challenger": {
-         "brier": 0.1575,
-         "logLoss": 0.4811,
-         "mean": 0.1965
+         "brier": 0.1582,
+         "logLoss": 0.4825,
+         "mean": 0.1975
         },
-        "games": 33,
+        "games": 34,
         "model": {
-         "brier": 0.1591,
-         "logLoss": 0.4874,
-         "mean": 0.1948
+         "brier": 0.1597,
+         "logLoss": 0.4885,
+         "mean": 0.1958
         },
-        "n": 383,
+        "n": 395,
         "name": "Favored by 7+",
         "sleeper": {
-         "brier": 0.1573,
-         "logLoss": 0.4845,
-         "mean": 0.1979
+         "brier": 0.1582,
+         "logLoss": 0.4874,
+         "mean": 0.1984
         },
         "vsModel": {
-         "dBrier": -1.56,
+         "dBrier": -1.51,
          "dBrierCI": [
-          -4.43,
-          1.5
+          -4.39,
+          1.04
          ],
-         "dLogLoss": -6.21,
+         "dLogLoss": -6.02,
          "dLogLossCI": [
-          -14.56,
-          1.94
+          -13.33,
+          0.58
          ]
         },
         "vsSleeper": {
-         "dBrier": 0.27,
+         "dBrier": -0.05,
          "dBrierCI": [
-          -4.06,
-          4.45
+          -4.33,
+          3.53
          ],
-         "dLogLoss": -3.32,
+         "dLogLoss": -4.96,
          "dLogLossCI": [
-          -16.18,
-          7.62
+          -18.35,
+          5.93
          ]
         }
        },
        "gl1535": {
-        "actual": 0.2471,
+        "actual": 0.2457,
         "challenger": {
-         "brier": 0.1705,
-         "logLoss": 0.5183,
-         "mean": 0.2132
+         "brier": 0.1696,
+         "logLoss": 0.5163,
+         "mean": 0.2129
         },
-        "games": 107,
+        "games": 108,
         "model": {
-         "brier": 0.1704,
-         "logLoss": 0.518,
-         "mean": 0.2229
+         "brier": 0.1696,
+         "logLoss": 0.516,
+         "mean": 0.2225
         },
-        "n": 174,
+        "n": 175,
         "name": "Goal-line share 15–35%",
         "sleeper": {
-         "brier": 0.1753,
-         "logLoss": 0.531,
-         "mean": 0.2204
+         "brier": 0.1744,
+         "logLoss": 0.529,
+         "mean": 0.2201
         },
         "vsModel": {
          "dBrier": 0.05,
          "dBrierCI": [
-          -4.53,
-          4.6
+          -4.25,
+          4.88
          ],
          "dLogLoss": 0.33,
          "dLogLossCI": [
-          -12.65,
-          14.22
+          -11.99,
+          14.31
          ]
         },
         "vsSleeper": {
          "dBrier": -4.78,
          "dBrierCI": [
-          -11.66,
-          0.56
+          -11.24,
+          0.98
          ],
-         "dLogLoss": -12.63,
+         "dLogLoss": -12.65,
          "dLogLossCI": [
-          -31.52,
-          2.57
+          -31.21,
+          2.33
          ]
         }
        },
        "implied275": {
-        "actual": 0.2424,
+        "actual": 0.2453,
         "challenger": {
-         "brier": 0.1507,
-         "logLoss": 0.4597,
-         "mean": 0.2108
+         "brier": 0.1516,
+         "logLoss": 0.4618,
+         "mean": 0.2113
         },
-        "games": 32,
+        "games": 33,
         "model": {
-         "brier": 0.1547,
-         "logLoss": 0.4706,
-         "mean": 0.2046
+         "brier": 0.1555,
+         "logLoss": 0.4723,
+         "mean": 0.2053
         },
-        "n": 363,
+        "n": 375,
         "name": "Implied team total 27.5+",
         "sleeper": {
-         "brier": 0.1497,
-         "logLoss": 0.4604,
-         "mean": 0.2079
+         "brier": 0.151,
+         "logLoss": 0.4643,
+         "mean": 0.208
         },
         "vsModel": {
-         "dBrier": -3.98,
+         "dBrier": -3.85,
          "dBrierCI": [
-          -7.07,
-          -1.14
+          -6.84,
+          -0.81
          ],
-         "dLogLoss": -10.86,
+         "dLogLoss": -10.51,
          "dLogLossCI": [
-          -20.15,
-          -3.39
+          -18.16,
+          -2.21
          ]
         },
         "vsSleeper": {
-         "dBrier": 0.96,
+         "dBrier": 0.61,
          "dBrierCI": [
-          -3.53,
-          4.91
+          -3.13,
+          4.21
          ],
-         "dLogLoss": -0.67,
+         "dLogLoss": -2.48,
          "dLogLossCI": [
-          -12.94,
-          11.22
+          -14.05,
+          8.26
          ]
         }
        },
        "runQb": {
-        "actual": 0.1642,
+        "actual": 0.1594,
         "challenger": {
-         "brier": 0.1373,
-         "logLoss": 0.4472,
-         "mean": 0.21
+         "brier": 0.1344,
+         "logLoss": 0.4403,
+         "mean": 0.2094
         },
-        "games": 59,
+        "games": 60,
         "model": {
-         "brier": 0.1384,
-         "logLoss": 0.451,
-         "mean": 0.2074
+         "brier": 0.1355,
+         "logLoss": 0.4439,
+         "mean": 0.2068
         },
-        "n": 67,
+        "n": 69,
         "name": "Running QBs (3.5+ projected carries)",
         "sleeper": {
-         "brier": 0.1462,
-         "logLoss": 0.4678,
-         "mean": 0.232
+         "brier": 0.1427,
+         "logLoss": 0.4595,
+         "mean": 0.23
         },
         "vsModel": {
-         "dBrier": -1.13,
+         "dBrier": -1.09,
          "dBrierCI": [
-          -4.33,
-          1.88
+          -4.34,
+          2
          ],
-         "dLogLoss": -3.76,
+         "dLogLoss": -3.65,
          "dLogLossCI": [
-          -13.34,
-          5.12
+          -12.76,
+          5.44
          ]
         },
         "vsSleeper": {
-         "dBrier": -8.86,
+         "dBrier": -8.34,
          "dBrierCI": [
-          -19.68,
-          0.29
+          -17.83,
+          0.28
          ],
-         "dLogLoss": -20.58,
+         "dLogLoss": -19.18,
          "dLogLossCI": [
-          -44.74,
-          2.6
+          -41.89,
+          1.81
          ]
         }
        },
        "te1": {
-        "actual": 0.2167,
+        "actual": 0.219,
         "challenger": {
-         "brier": 0.1623,
-         "logLoss": 0.5005,
-         "mean": 0.2347
+         "brier": 0.1625,
+         "logLoss": 0.5008,
+         "mean": 0.2349
         },
-        "games": 127,
+        "games": 128,
         "model": {
-         "brier": 0.162,
-         "logLoss": 0.4982,
-         "mean": 0.2254
+         "brier": 0.1622,
+         "logLoss": 0.4985,
+         "mean": 0.2257
         },
-        "n": 240,
+        "n": 242,
         "name": "TE1s",
         "sleeper": {
-         "brier": 0.1632,
-         "logLoss": 0.5034,
-         "mean": 0.246
+         "brier": 0.1634,
+         "logLoss": 0.5035,
+         "mean": 0.2463
         },
         "vsModel": {
          "dBrier": 0.29,
          "dBrierCI": [
-          -3.96,
-          4.19
+          -3.75,
+          3.91
          ],
-         "dLogLoss": 2.35,
+         "dLogLoss": 2.33,
          "dLogLossCI": [
-          -8.33,
-          12.06
+          -7.92,
+          11.41
          ]
         },
         "vsSleeper": {
-         "dBrier": -0.96,
+         "dBrier": -0.85,
          "dBrierCI": [
-          -7.02,
-          5.01
+          -6.86,
+          4.64
          ],
-         "dLogLoss": -2.91,
+         "dLogLoss": -2.71,
          "dLogLossCI": [
-          -18.93,
-          12.17
+          -18.18,
+          11.12
          ]
         }
        }
       },
       "teGap": {
        "flagged": false,
-       "gapBlendPts": 1.8,
-       "gapModelPts": 0.87,
-       "gapSleeperPts": 2.93,
-       "n": 240,
+       "gapBlendPts": 1.59,
+       "gapModelPts": 0.67,
+       "gapSleeperPts": 2.73,
+       "n": 242,
        "provisional": false,
-       "reason": "TE1 gap closed or small: blend 1.8 pts vs actual (model 0.87)"
+       "reason": "TE1 gap closed or small: blend 1.59 pts vs actual (model 0.67)"
       }
      }
     },
     "promotion": {
      "metrics": {
-      "brierDiff": -0.0008065629011396882,
+      "brierDiff": -0.0007995493106949952,
       "challenger": {
-       "brier": 0.10949754716802625,
-       "ece": 0.010675595432300176,
-       "logLoss": 0.3558571813789191
+       "brier": 0.11003155446099078,
+       "ece": 0.011105503399158315,
+       "logLoss": 0.3575107445284907
       },
       "champion": {
-       "brier": 0.11029958029363801,
-       "ece": 0.014503947797716191,
-       "logLoss": 0.3583605422250773
+       "brier": 0.1108273561864683,
+       "ece": 0.014904111362900645,
+       "logLoss": 0.35999465550080373
       },
-      "games": 114,
+      "games": 115,
       "interval": [
-       -0.0015783451381111337,
-       -0.00003478066416824253
+       -0.0015647144554817242,
+       -0.000034384165908266226
       ],
-      "paired": 3065,
+      "paired": 3089,
       "protected": {
        "contributors": {
-        "challenger": 0.17083685927096748,
-        "champion": 0.1723639631354835,
-        "n": 1550
+        "challenger": 0.17079936764217235,
+        "champion": 0.17231183472843423,
+        "n": 1565
        },
        "highTd": {
-        "challenger": 0.21018256464788726,
-        "champion": 0.21196133077464785,
-        "n": 142
+        "challenger": 0.20887474839160833,
+        "champion": 0.21064107559440556,
+        "n": 143
        },
        "teamCalls": {
-        "challenger": 0.23030290502242146,
-        "champion": 0.2293353119282511,
-        "n": 223
+        "challenger": 0.22900050071111103,
+        "champion": 0.2280415084444444,
+        "n": 225
        }
       }
      },
@@ -4005,52 +4005,52 @@
     },
     "summary": {
      "all": {
-      "brier": 0.10994553314552259,
-      "flat25Brier": 0.1382222321909205,
-      "logLoss": 0.35818852232034953,
+      "brier": 0.11014435637761441,
+      "flat25Brier": 0.13839844448417665,
+      "logLoss": 0.35861269333889645,
       "matched": {
-       "model": 0.12909978990672402,
-       "modelLogLoss": 0.4137472679466158,
-       "n": 4610,
-       "published": 0.12928084395051354,
-       "publishedLogLoss": 0.41500584630680953
+       "model": 0.12931245208729425,
+       "modelLogLoss": 0.4141834677012624,
+       "n": 4628,
+       "published": 0.12952655492937898,
+       "publishedLogLoss": 0.4155389520785739
       },
-      "n": 5573,
-      "prospectiveN": 3452,
-      "reconstructedN": 2121
+      "n": 5593,
+      "prospectiveN": 3476,
+      "reconstructedN": 2117
      },
      "highTd": {
-      "brier": 0.2108032732026144,
-      "flat25Brier": 0.2749183006535948,
-      "logLoss": 0.6046953860155365,
+      "brier": 0.20958484181818185,
+      "flat25Brier": 0.273538961038961,
+      "logLoss": 0.6018409388340304,
       "matched": {
-       "model": 0.21189640203947369,
-       "modelLogLoss": 0.6071120052749928,
-       "n": 152,
-       "published": 0.21421834145811766,
-       "publishedLogLoss": 0.6138029686759908
+       "model": 0.21066286241830065,
+       "modelLogLoss": 0.6042231066788398,
+       "n": 153,
+       "published": 0.2129955804240678,
+       "publishedLogLoss": 0.6109676551552328
       },
-      "n": 153,
-      "prospectiveN": 153,
+      "n": 154,
+      "prospectiveN": 154,
       "reconstructedN": 0
      },
      "missingExcluded": 0,
      "pending": 0,
-     "prospective": 3452,
-     "reconstructed": 2121,
+     "prospective": 3476,
+     "reconstructed": 2117,
      "teamCalls": {
-      "brier": 0.23094995022388062,
-      "flat25Brier": 0.2726990049751244,
-      "logLoss": 0.6539787343855669,
+      "brier": 0.23024223056930698,
+      "flat25Brier": 0.2728960396039604,
+      "logLoss": 0.6523746797362411,
       "matched": {
-       "model": 0.23115912154613472,
-       "modelLogLoss": 0.6544033772234916,
-       "n": 401,
-       "published": 0.23590349711409614,
-       "publishedLogLoss": 0.6647096720420835
+       "model": 0.23044860769230774,
+       "modelLogLoss": 0.6527932348810511,
+       "n": 403,
+       "published": 0.23504887615316092,
+       "publishedLogLoss": 0.6628022511990624
       },
-      "n": 402,
-      "prospectiveN": 250,
+      "n": 404,
+      "prospectiveN": 252,
       "reconstructedN": 152
      }
     },
@@ -4062,30 +4062,30 @@
      "passYd": {
       "byConfidence": {
        "High": {
-        "bias": -4.748357988165678,
-        "coverage": 0.7928994082840237,
-        "mae": 57.51070118343193,
-        "n": 169
+        "bias": -5.5617264705882326,
+        "coverage": 0.788235294117647,
+        "mae": 58.01370294117645,
+        "n": 170
        },
        "Low": {
-        "bias": 3.6679852657004823,
-        "coverage": 0.8647342995169082,
-        "mae": 36.103007004830964,
-        "n": 414
+        "bias": 3.713419036144577,
+        "coverage": 0.8650602409638555,
+        "mae": 36.070284096385585,
+        "n": 415
        },
        "Med": {
-        "bias": -15.630222362869196,
-        "coverage": 0.729957805907173,
-        "mae": 78.08309324894513,
-        "n": 237
+        "bias": -15.826277731092434,
+        "coverage": 0.7310924369747899,
+        "mae": 78.01674159663864,
+        "n": 238
        }
       },
       "bySegment": {
        "QB|primary|available": {
-        "bias": -7.09069192825112,
-        "coverage": 0.7399103139013453,
-        "mae": 63.38182107623316,
-        "n": 223
+        "bias": -7.940163111111111,
+        "coverage": 0.7377777777777778,
+        "mae": 63.73092666666665,
+        "n": 225
        },
        "QB|primary|uncertain": {
         "bias": 11.819633766233775,
@@ -4112,18 +4112,18 @@
         "n": 193
        },
        "QB|support|uncertain": {
-        "bias": -18.483382051282042,
-        "coverage": 0.8803418803418803,
-        "mae": 34.36517521367521,
-        "n": 117
+        "bias": -18.13587033898304,
+        "coverage": 0.8813559322033898,
+        "mae": 34.26481779661017,
+        "n": 118
        }
       },
       "bySource": {
        "prospective": {
-        "bias": -1.9970164062500015,
-        "coverage": 0.84375,
-        "mae": 46.852663671875064,
-        "n": 512
+        "bias": -2.340314174757283,
+        "coverage": 0.8427184466019417,
+        "mae": 47.0221343689321,
+        "n": 515
        },
        "reconstructed": {
         "bias": -6.382522402597403,
@@ -4133,16 +4133,16 @@
        }
       },
       "overall": {
-       "bias": -3.644255243902439,
-       "coverage": 0.8109756097560976,
-       "mae": 52.64834939024398,
-       "n": 820
+       "bias": -3.853072539489672,
+       "coverage": 0.81044957472661,
+       "mae": 52.73327083839619,
+       "n": 823
       },
       "prospective": {
-       "bias": -1.9970164062500015,
-       "coverage": 0.84375,
-       "mae": 46.852663671875064,
-       "n": 512
+       "bias": -2.340314174757283,
+       "coverage": 0.8427184466019417,
+       "mae": 47.0221343689321,
+       "n": 515
       }
      },
      "rec": {
@@ -4154,29 +4154,29 @@
         "n": 123
        },
        "Low": {
-        "bias": -0.0826765634870501,
-        "coverage": 0.9065066329753633,
-        "mae": 0.557608654453569,
-        "n": 3166
+        "bias": -0.08424678233438507,
+        "coverage": 0.9063091482649842,
+        "mae": 0.5581127760252366,
+        "n": 3170
        },
        "Med": {
-        "bias": -0.23722679509632275,
-        "coverage": 0.808231173380035,
-        "mae": 1.564763747810858,
-        "n": 2284
+        "bias": -0.24085930434782668,
+        "coverage": 0.8078260869565217,
+        "mae": 1.5660581739130435,
+        "n": 2300
        }
       },
       "bySegment": {
        "QB|primary|available": {
-        "bias": 0.0009529147982062781,
-        "coverage": 0.9955156950672646,
-        "mae": 0.00992152466367713,
-        "n": 223
+        "bias": 0.0010502222222222224,
+        "coverage": 0.9955555555555555,
+        "mae": 0.00993911111111111,
+        "n": 225
        },
        "QB|primary|uncertain": {
-        "bias": -0.011362987012987012,
+        "bias": -0.011370129870129869,
         "coverage": 0.987012987012987,
-        "mae": 0.01461103896103896,
+        "mae": 0.014603896103896105,
         "n": 154
        },
        "QB|reserve|available": {
@@ -4201,142 +4201,142 @@
         "bias": 0,
         "coverage": 1,
         "mae": 0,
-        "n": 117
+        "n": 118
        },
        "RB|primary|available": {
-        "bias": -0.031045267489711884,
-        "coverage": 0.8436213991769548,
-        "mae": 1.3076559670781893,
-        "n": 243
+        "bias": -0.05398983739837393,
+        "coverage": 0.8414634146341463,
+        "mae": 1.3150321138211383,
+        "n": 246
        },
        "RB|primary|uncertain": {
-        "bias": -0.6461610526315786,
+        "bias": -0.6472642105263154,
         "coverage": 0.8052631578947368,
-        "mae": 1.3762105263157896,
+        "mae": 1.3758642105263161,
         "n": 190
        },
        "RB|reserve|available": {
-        "bias": 0.04608387978142077,
-        "coverage": 0.8961748633879781,
-        "mae": 0.5992144808743167,
-        "n": 366
+        "bias": 0.04593777173913045,
+        "coverage": 0.8967391304347826,
+        "mae": 0.5967611413043477,
+        "n": 368
        },
        "RB|reserve|uncertain": {
-        "bias": -0.17033049327354266,
-        "coverage": 0.8565022421524664,
-        "mae": 0.58572331838565,
-        "n": 223
+        "bias": -0.17913881278538815,
+        "coverage": 0.8538812785388128,
+        "mae": 0.5910410958904107,
+        "n": 219
        },
        "RB|support|available": {
-        "bias": -0.19154624277456653,
-        "coverage": 0.861271676300578,
-        "mae": 1.1582502890173405,
-        "n": 173
+        "bias": -0.187162643678161,
+        "coverage": 0.8620689655172413,
+        "mae": 1.1548764367816087,
+        "n": 174
        },
        "RB|support|uncertain": {
-        "bias": -0.4792375838926175,
+        "bias": -0.48001812080536915,
         "coverage": 0.8456375838926175,
-        "mae": 1.051173154362416,
+        "mae": 1.051694630872483,
         "n": 149
        },
        "TE|primary|available": {
-        "bias": 0.07034361233480176,
-        "coverage": 0.801762114537445,
-        "mae": 1.771378854625551,
-        "n": 227
+        "bias": 0.06526798245614035,
+        "coverage": 0.8026315789473685,
+        "mae": 1.7683767543859652,
+        "n": 228
        },
        "TE|primary|uncertain": {
-        "bias": -0.7671957575757579,
-        "coverage": 0.7757575757575758,
-        "mae": 1.8453254545454536,
-        "n": 165
+        "bias": -0.7790506024096389,
+        "coverage": 0.7710843373493976,
+        "mae": 1.8489915662650593,
+        "n": 166
        },
        "TE|reserve|available": {
-        "bias": -0.031059452736318396,
-        "coverage": 0.8631840796019901,
-        "mae": 0.6052664179104476,
-        "n": 402
+        "bias": -0.030766584158415832,
+        "coverage": 0.8638613861386139,
+        "mae": 0.6025695544554454,
+        "n": 404
        },
        "TE|reserve|uncertain": {
-        "bias": -0.26990125000000004,
+        "bias": -0.27007041666666676,
         "coverage": 0.85,
-        "mae": 0.64759125,
+        "mae": 0.6476537499999998,
         "n": 240
        },
        "TE|support|available": {
-        "bias": 0.062833014354067,
-        "coverage": 0.8803827751196173,
-        "mae": 1.0661478468899526,
-        "n": 209
+        "bias": 0.04977677725118485,
+        "coverage": 0.8767772511848341,
+        "mae": 1.0764725118483418,
+        "n": 211
        },
        "TE|support|uncertain": {
-        "bias": -0.253151948051948,
+        "bias": -0.253885064935065,
         "coverage": 0.8636363636363636,
-        "mae": 0.9403896103896106,
+        "mae": 0.9407097402597405,
         "n": 154
        },
        "WR|primary|available": {
-        "bias": -0.09630676328502417,
-        "coverage": 0.7536231884057971,
-        "mae": 2.0783840579710144,
-        "n": 207
+        "bias": -0.08630721153846156,
+        "coverage": 0.7548076923076923,
+        "mae": 2.0779283653846155,
+        "n": 208
        },
        "WR|primary|uncertain": {
-        "bias": -0.6445030674846625,
-        "coverage": 0.8588957055214724,
-        "mae": 2.1515533742331283,
-        "n": 163
+        "bias": -0.6481408536585366,
+        "coverage": 0.8597560975609756,
+        "mae": 2.143222560975609,
+        "n": 164
        },
        "WR|reserve|available": {
-        "bias": 0.16478894536213481,
-        "coverage": 0.8792884371029225,
-        "mae": 1.0862878017789068,
-        "n": 787
+        "bias": 0.1656709595959597,
+        "coverage": 0.8787878787878788,
+        "mae": 1.091860353535353,
+        "n": 792
        },
        "WR|reserve|uncertain": {
-        "bias": -0.37251142284569133,
+        "bias": -0.37316332665330665,
         "coverage": 0.8176352705410822,
-        "mae": 1.0823951903807614,
+        "mae": 1.0820955911823646,
         "n": 499
        },
        "WR|support|available": {
-        "bias": 0.18759108910891095,
-        "coverage": 0.7326732673267327,
-        "mae": 1.768832673267326,
-        "n": 202
+        "bias": 0.17443990147783256,
+        "coverage": 0.7339901477832512,
+        "mae": 1.7723463054187185,
+        "n": 203
        },
        "WR|support|uncertain": {
-        "bias": -0.8026688311688314,
-        "coverage": 0.7792207792207793,
-        "mae": 1.8859337662337652,
-        "n": 154
+        "bias": -0.8212903225806454,
+        "coverage": 0.7741935483870968,
+        "mae": 1.8956890322580637,
+        "n": 155
        }
       },
       "bySource": {
        "prospective": {
-        "bias": 0.008759125144843614,
-        "coverage": 0.8673232908458864,
-        "mae": 0.9919024044032445,
-        "n": 3452
+        "bias": 0.004511910241657124,
+        "coverage": 0.866800920598389,
+        "mae": 0.9946253164556962,
+        "n": 3476
        },
        "reconstructed": {
-        "bias": -0.362558651579444,
-        "coverage": 0.8561999057048562,
-        "mae": 1.0205759075907586,
-        "n": 2121
+        "bias": -0.36461620217288654,
+        "coverage": 0.85592820028342,
+        "mae": 1.0218294284364662,
+        "n": 2117
        }
       },
       "overall": {
-       "bias": -0.1325588372510315,
-       "coverage": 0.8630898977211555,
-       "mae": 1.0028151085591217,
-       "n": 5573
+       "bias": -0.13520634721973873,
+       "coverage": 0.8626854997318076,
+       "mae": 1.0049223136062913,
+       "n": 5593
       },
       "prospective": {
-       "bias": 0.008759125144843614,
-       "coverage": 0.8673232908458864,
-       "mae": 0.9919024044032445,
-       "n": 3452
+       "bias": 0.004511910241657124,
+       "coverage": 0.866800920598389,
+       "mae": 0.9946253164556962,
+       "n": 3476
       }
      },
      "recYd": {
@@ -4348,29 +4348,29 @@
         "n": 65
        },
        "Low": {
-        "bias": -0.968668583690988,
-        "coverage": 0.9041487839771102,
-        "mae": 7.186300686695292,
-        "n": 3495
+        "bias": -0.9868004286939139,
+        "coverage": 0.903972563589597,
+        "mae": 7.191836724778521,
+        "n": 3499
        },
        "Med": {
-        "bias": -3.4388103328365585,
-        "coverage": 0.827123695976155,
-        "mae": 21.85917009438653,
-        "n": 2013
+        "bias": -3.4709375061606664,
+        "coverage": 0.826515524889108,
+        "mae": 21.87756678166589,
+        "n": 2029
        }
       },
       "bySegment": {
        "QB|primary|available": {
-        "bias": 0.03213139013452915,
-        "coverage": 0.9865470852017937,
-        "mae": 0.05938968609865471,
-        "n": 223
+        "bias": 0.03184577777777777,
+        "coverage": 0.9866666666666667,
+        "mae": 0.058861777777777784,
+        "n": 225
        },
        "QB|primary|uncertain": {
-        "bias": -0.05043701298701299,
+        "bias": -0.05044415584415584,
         "coverage": 0.987012987012987,
-        "mae": 0.05345909090909091,
+        "mae": 0.053451948051948056,
         "n": 154
        },
        "QB|reserve|available": {
@@ -4395,142 +4395,142 @@
         "bias": 0,
         "coverage": 1,
         "mae": 0,
-        "n": 117
+        "n": 118
        },
        "RB|primary|available": {
-        "bias": -0.8996563786008229,
-        "coverage": 0.9094650205761317,
-        "mae": 12.769574074074082,
-        "n": 243
+        "bias": -1.23095162601626,
+        "coverage": 0.9065040650406504,
+        "mae": 12.96228252032521,
+        "n": 246
        },
        "RB|primary|uncertain": {
-        "bias": -4.89029263157895,
+        "bias": -4.898810526315791,
         "coverage": 0.7842105263157895,
-        "mae": 12.786750526315796,
+        "mae": 12.783197894736846,
         "n": 190
        },
        "RB|reserve|available": {
-        "bias": 0.44966174863387987,
-        "coverage": 0.9371584699453552,
-        "mae": 4.915038797814203,
-        "n": 366
+        "bias": 0.4574576086956522,
+        "coverage": 0.9375,
+        "mae": 4.898566304347821,
+        "n": 368
        },
        "RB|reserve|uncertain": {
-        "bias": -1.1364538116591927,
-        "coverage": 0.8834080717488789,
-        "mae": 4.706664573991029,
-        "n": 223
+        "bias": -1.1978899543378991,
+        "coverage": 0.8812785388127854,
+        "mae": 4.752939269406392,
+        "n": 219
        },
        "RB|support|available": {
-        "bias": -3.4344098265895977,
-        "coverage": 0.884393063583815,
-        "mae": 12.790879190751447,
-        "n": 173
+        "bias": -3.393395402298853,
+        "coverage": 0.8850574712643678,
+        "mae": 12.738644827586208,
+        "n": 174
        },
        "RB|support|uncertain": {
-        "bias": -2.235091946308724,
+        "bias": -2.240845637583891,
         "coverage": 0.8389261744966443,
-        "mae": 8.732461073825505,
+        "mae": 8.7338,
         "n": 149
        },
        "TE|primary|available": {
-        "bias": -1.5060211453744499,
-        "coverage": 0.8678414096916299,
-        "mae": 20.909988546255505,
-        "n": 227
+        "bias": -1.4848521929824567,
+        "coverage": 0.868421052631579,
+        "mae": 20.832841666666667,
+        "n": 228
        },
        "TE|primary|uncertain": {
-        "bias": -8.442291515151519,
-        "coverage": 0.7636363636363637,
-        "mae": 22.627683030303032,
-        "n": 165
+        "bias": -8.60707771084338,
+        "coverage": 0.7590361445783133,
+        "mae": 22.690166867469884,
+        "n": 166
        },
        "TE|reserve|available": {
-        "bias": -0.07442810945273633,
-        "coverage": 0.9203980099502488,
-        "mae": 5.973022636815926,
-        "n": 402
+        "bias": -0.0665061881188119,
+        "coverage": 0.9207920792079208,
+        "mae": 5.9510066831683215,
+        "n": 404
        },
        "TE|reserve|uncertain": {
-        "bias": -2.4408508333333345,
+        "bias": -2.4426250000000005,
         "coverage": 0.8541666666666666,
-        "mae": 6.458573333333335,
+        "mae": 6.459166666666669,
         "n": 240
        },
        "TE|support|available": {
-        "bias": -0.04109282296650707,
-        "coverage": 0.8851674641148325,
-        "mae": 13.357341626794259,
-        "n": 209
+        "bias": -0.17337867298578186,
+        "coverage": 0.8815165876777251,
+        "mae": 13.454483886255924,
+        "n": 211
        },
        "TE|support|uncertain": {
-        "bias": -1.3435285714285712,
+        "bias": -1.351107792207792,
         "coverage": 0.8896103896103896,
-        "mae": 10.18545584415585,
+        "mae": 10.188911688311691,
         "n": 154
        },
        "WR|primary|available": {
-        "bias": -3.944619806763285,
-        "coverage": 0.7536231884057971,
-        "mae": 34.23288647342993,
-        "n": 207
+        "bias": -3.7499634615384614,
+        "coverage": 0.7548076923076923,
+        "mae": 34.243997115384595,
+        "n": 208
        },
        "WR|primary|uncertain": {
-        "bias": -12.512217791411041,
-        "coverage": 0.8098159509202454,
-        "mae": 34.121859509202466,
-        "n": 163
+        "bias": -12.533498170731708,
+        "coverage": 0.8109756097560976,
+        "mae": 33.98202743902441,
+        "n": 164
        },
        "WR|reserve|available": {
-        "bias": 2.438797077509532,
-        "coverage": 0.8703939008894537,
-        "mae": 16.24725527318933,
-        "n": 787
+        "bias": 2.459689015151517,
+        "coverage": 0.8699494949494949,
+        "mae": 16.31434330808081,
+        "n": 792
        },
        "WR|reserve|uncertain": {
-        "bias": -5.11427755511022,
+        "bias": -5.122430861723448,
         "coverage": 0.7915831663326653,
-        "mae": 15.018213026052104,
+        "mae": 15.017402404809618,
         "n": 499
        },
        "WR|support|available": {
-        "bias": 2.241017821782177,
-        "coverage": 0.8118811881188119,
-        "mae": 27.319725742574246,
-        "n": 202
+        "bias": 2.2130256157635455,
+        "coverage": 0.812807881773399,
+        "mae": 27.202098522167475,
+        "n": 203
        },
        "WR|support|uncertain": {
-        "bias": -14.874295454545452,
-        "coverage": 0.7662337662337663,
-        "mae": 27.792455194805203,
-        "n": 154
+        "bias": -15.308475483870966,
+        "coverage": 0.7612903225806451,
+        "mae": 28.121372258064525,
+        "n": 155
        }
       },
       "bySource": {
        "prospective": {
-        "bias": -0.25977670915411327,
-        "coverage": 0.891657010428737,
-        "mae": 12.92769177288533,
-        "n": 3452
+        "bias": -0.30413808975834267,
+        "coverage": 0.8909666283084005,
+        "mae": 12.966468469505227,
+        "n": 3476
        },
        "reconstructed": {
-        "bias": -4.317316595945295,
-        "coverage": 0.8448844884488449,
-        "mae": 12.641389674681754,
-        "n": 2121
+        "bias": -4.338270524326868,
+        "coverage": 0.8445914029286726,
+        "mae": 12.660616202172893,
+        "n": 2117
        }
       },
       "overall": {
-       "bias": -1.8040153777139785,
-       "coverage": 0.8738560918715235,
-       "mae": 12.818729499371965,
-       "n": 5573
+       "bias": -1.8310929197210821,
+       "coverage": 0.8734131950652602,
+       "mae": 12.8507006794207,
+       "n": 5593
       },
       "prospective": {
-       "bias": -0.25977670915411327,
-       "coverage": 0.891657010428737,
-       "mae": 12.92769177288533,
-       "n": 3452
+       "bias": -0.30413808975834267,
+       "coverage": 0.8909666283084005,
+       "mae": 12.966468469505227,
+       "n": 3476
       }
      },
      "rushYd": {
@@ -4542,29 +4542,29 @@
         "n": 54
        },
        "Low": {
-        "bias": -0.12979315128826313,
-        "coverage": 0.9279894296410482,
-        "mae": 2.3375025985465787,
-        "n": 4541
+        "bias": -0.12721196750109867,
+        "coverage": 0.9279754062362758,
+        "mae": 2.33273467281511,
+        "n": 4554
        },
        "Med": {
-        "bias": -4.286089161554191,
-        "coverage": 0.7689161554192229,
-        "mae": 19.677245603271977,
-        "n": 978
+        "bias": -4.174683451776649,
+        "coverage": 0.7705583756345178,
+        "mae": 19.609061116751263,
+        "n": 985
        }
       },
       "bySegment": {
        "QB|primary|available": {
-        "bias": -0.25550538116591914,
-        "coverage": 0.7802690582959642,
-        "mae": 10.453875784753357,
-        "n": 223
+        "bias": -0.19303999999999985,
+        "coverage": 0.7822222222222223,
+        "mae": 10.421146666666662,
+        "n": 225
        },
        "QB|primary|uncertain": {
-        "bias": -2.6368012987012994,
+        "bias": -2.617812987012988,
         "coverage": 0.6818181818181818,
-        "mae": 11.575424675324669,
+        "mae": 11.564925974025968,
         "n": 154
        },
        "QB|reserve|available": {
@@ -4574,9 +4574,9 @@
         "n": 84
        },
        "QB|reserve|uncertain": {
-        "bias": -2.667942857142857,
+        "bias": -2.6634326530612236,
         "coverage": 0.7755102040816326,
-        "mae": 4.287755102040816,
+        "mae": 4.292265306122449,
         "n": 49
        },
        "QB|support|available": {
@@ -4586,76 +4586,76 @@
         "n": 193
        },
        "QB|support|uncertain": {
-        "bias": -3.59765811965812,
-        "coverage": 0.811965811965812,
-        "mae": 5.664683760683759,
-        "n": 117
+        "bias": -3.5143067796610175,
+        "coverage": 0.8050847457627118,
+        "mae": 5.6695406779661,
+        "n": 118
        },
        "RB|primary|available": {
-        "bias": -2.2888259259259276,
-        "coverage": 0.7942386831275721,
-        "mae": 25.2963427983539,
-        "n": 243
+        "bias": -2.0489504065040665,
+        "coverage": 0.7967479674796748,
+        "mae": 25.199813821138203,
+        "n": 246
        },
        "RB|primary|uncertain": {
-        "bias": -9.521286842105262,
-        "coverage": 0.8210526315789474,
-        "mae": 24.091635263157883,
+        "bias": -9.454928947368419,
+        "coverage": 0.8263157894736842,
+        "mae": 24.092536315789467,
         "n": 190
        },
        "RB|reserve|available": {
-        "bias": 2.2792767759562826,
-        "coverage": 0.912568306010929,
-        "mae": 9.581325409836072,
-        "n": 366
+        "bias": 2.2363679347826073,
+        "coverage": 0.9103260869565217,
+        "mae": 9.578538586956528,
+        "n": 368
        },
        "RB|reserve|uncertain": {
-        "bias": -2.2099748878923764,
-        "coverage": 0.7668161434977578,
-        "mae": 8.237418834080717,
-        "n": 223
+        "bias": -2.181395433789955,
+        "coverage": 0.7671232876712328,
+        "mae": 8.222529680365296,
+        "n": 219
        },
        "RB|support|available": {
-        "bias": -5.566747398843929,
-        "coverage": 0.7803468208092486,
-        "mae": 22.653412138728328,
-        "n": 173
+        "bias": -5.561354022988504,
+        "coverage": 0.7816091954022989,
+        "mae": 22.549819540229887,
+        "n": 174
        },
        "RB|support|uncertain": {
-        "bias": -4.588434899328858,
+        "bias": -4.5495604026845635,
         "coverage": 0.7046979865771812,
-        "mae": 17.929691275167784,
+        "mae": 17.937857046979865,
         "n": 149
        },
        "TE|primary|available": {
-        "bias": -0.06590660792951546,
-        "coverage": 0.9515418502202643,
-        "mae": 0.23183083700440535,
-        "n": 227
+        "bias": -0.06561754385964916,
+        "coverage": 0.9517543859649122,
+        "mae": 0.23081403508771936,
+        "n": 228
        },
        "TE|primary|uncertain": {
-        "bias": -0.03455757575757574,
-        "coverage": 0.9757575757575757,
-        "mae": 0.12768484848484848,
-        "n": 165
+        "bias": -0.03425602409638553,
+        "coverage": 0.9759036144578314,
+        "mae": 0.1270090361445783,
+        "n": 166
        },
        "TE|reserve|available": {
-        "bias": -0.019153233830845783,
-        "coverage": 0.9925373134328358,
-        "mae": 0.06386865671641791,
-        "n": 402
+        "bias": -0.01890272277227724,
+        "coverage": 0.9925742574257426,
+        "mae": 0.06370816831683167,
+        "n": 404
        },
        "TE|reserve|uncertain": {
-        "bias": -0.015462083333333333,
+        "bias": -0.015417083333333335,
         "coverage": 0.9958333333333333,
-        "mae": 0.034537916666666654,
+        "mae": 0.03458291666666666,
         "n": 240
        },
        "TE|support|available": {
-        "bias": -0.0066430622009569385,
-        "coverage": 0.9904306220095693,
-        "mae": 0.0483358851674641,
-        "n": 209
+        "bias": -0.006266824644549763,
+        "coverage": 0.990521327014218,
+        "mae": 0.04819099526066349,
+        "n": 211
        },
        "TE|support|uncertain": {
         "bias": -0.02456753246753247,
@@ -4664,67 +4664,67 @@
         "n": 154
        },
        "WR|primary|available": {
-        "bias": 0.4276222222222224,
-        "coverage": 0.9468599033816425,
-        "mae": 1.7609681159420298,
-        "n": 207
+        "bias": 0.4286889423076925,
+        "coverage": 0.9471153846153846,
+        "mae": 1.75562451923077,
+        "n": 208
        },
        "WR|primary|uncertain": {
-        "bias": -0.4479766871165644,
-        "coverage": 0.8404907975460123,
-        "mae": 1.8936012269938653,
-        "n": 163
+        "bias": -0.4222481707317074,
+        "coverage": 0.8414634146341463,
+        "mae": 1.905051829268293,
+        "n": 164
        },
        "WR|reserve|available": {
-        "bias": -0.417746124523507,
-        "coverage": 0.9479034307496823,
-        "mae": 1.1780764930114354,
-        "n": 787
+        "bias": -0.42655227272727275,
+        "coverage": 0.946969696969697,
+        "mae": 1.1891578282828277,
+        "n": 792
        },
        "WR|reserve|uncertain": {
-        "bias": -0.2527222444889779,
+        "bias": -0.2525404809619238,
         "coverage": 0.9378757515030061,
-        "mae": 0.6877026052104204,
+        "mae": 0.6878843687374745,
         "n": 499
        },
        "WR|support|available": {
-        "bias": 0.2127153465346535,
-        "coverage": 0.9257425742574258,
-        "mae": 1.619287623762375,
-        "n": 202
+        "bias": 0.21781133004926112,
+        "coverage": 0.9261083743842364,
+        "mae": 1.6174546798029545,
+        "n": 203
        },
        "WR|support|uncertain": {
-        "bias": -0.11738571428571438,
-        "coverage": 0.922077922077922,
-        "mae": 1.166062337662338,
-        "n": 154
+        "bias": -0.11508064516129043,
+        "coverage": 0.9225806451612903,
+        "mae": 1.1598354838709681,
+        "n": 155
        }
       },
       "bySource": {
        "prospective": {
-        "bias": -0.33435443221320915,
-        "coverage": 0.910196987253766,
-        "mae": 5.7488201911935075,
-        "n": 3452
+        "bias": -0.3168610184119673,
+        "coverage": 0.9099539700805523,
+        "mae": 5.742251294591481,
+        "n": 3476
        },
        "reconstructed": {
-        "bias": -1.7659474304573293,
-        "coverage": 0.8788307402168788,
-        "mae": 5.494123290900517,
-        "n": 2121
+        "bias": -1.7517986301369834,
+        "coverage": 0.8795465281058101,
+        "mae": 5.487553471894188,
+        "n": 2117
        }
       },
       "overall": {
-       "bias": -0.8791972007895177,
-       "coverage": 0.8982594652790239,
-       "mae": 5.651886380764394,
-       "n": 5573
+       "bias": -0.8599976041480397,
+       "coverage": 0.8984444841766493,
+       "mae": 5.6458459145360225,
+       "n": 5593
       },
       "prospective": {
-       "bias": -0.33435443221320915,
-       "coverage": 0.910196987253766,
-       "mae": 5.7488201911935075,
-       "n": 3452
+       "bias": -0.3168610184119673,
+       "coverage": 0.9099539700805523,
+       "mae": 5.742251294591481,
+       "n": 3476
       }
      }
     }
@@ -4772,7 +4772,9 @@
    "t2 spot: -5%",
    "t3 spot: +8%"
   ],
-  "inWeek": null,
+  "inWeek": {
+   "confirmed": 24
+  },
   "label": "Learned from finished games, from the last three weeks",
   "modelVersion": "endzone-4.6.0",
   "scales": {
