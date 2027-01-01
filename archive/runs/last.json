@@ -3,16 +3,16 @@
   "learned": {
    "active": {
     "band": {
-     "15to25": 1.002259575394743,
-     "25to35": 1.019664259729537,
-     "35to50": 0.934842387659289,
+     "15to25": 1.0079380227207875,
+     "25to35": 0.9639930116384637,
+     "35to50": 0.9442858894674369,
      "50plus": 1.0408053010323393,
-     "lt15": 0.941192707347073
+     "lt15": 0.8745260406804065
     },
     "basis": [
      {
-      "applied": false,
-      "prospective": 0,
+      "applied": true,
+      "prospective": 25,
       "reconstructed": 0,
       "week": 17
      },
@@ -39,20 +39,21 @@
      "t3": 0.9949761803301898
     },
     "vol": {
-     "passYd": 0.9625180192189653,
-     "rec": 1.0024445384834146,
-     "recYd": 0.9592914137305613,
-     "rushYd": 1.0239449321251863
+     "passYd": 0.9958513525522988,
+     "rec": 1.0182682739293054,
+     "recYd": 0.9926247470638946,
+     "rushYd": 1.0238804205090168
     }
    },
    "describe": [
     "Learned from finished games, from the last three weeks",
     "rushYd: +2%",
-    "recYd: -4%",
-    "passYd: -4%",
-    "lt15 chances: -6%",
-    "25to35 chances: +2%",
-    "35to50 chances: -7%",
+    "rec: +2%",
+    "recYd: -1%",
+    "lt15 chances: -13%",
+    "15to25 chances: +1%",
+    "25to35 chances: -4%",
+    "35to50 chances: -6%",
     "50plus chances: +4%",
     "r1 spot: -4%",
     "r2 spot: -7%",
@@ -63,28 +64,28 @@
    ],
    "drivesPromotion": {
     "metrics": {
-     "brierDiff": -0.0006423822893576943,
+     "brierDiff": -0.0006376239020291189,
      "challenger": {
-      "brier": 0.10900370111266408,
-      "ece": 0.010018563041655004,
-      "logLoss": 0.35311457552664693
+      "brier": 0.10879919055802315,
+      "ece": 0.009627290394225427,
+      "logLoss": 0.35255759562818145
      },
      "champion": {
-      "brier": 0.10964306791165769,
-      "ece": 0.013385239027117756,
-      "logLoss": 0.3547486958009652
+      "brier": 0.1094341197751248,
+      "ece": 0.012836285397001717,
+      "logLoss": 0.354180374146015
      },
-     "games": 134,
+     "games": 135,
      "interval": [
-      -0.0012744654841945003,
-      -0.000010299094520888367
+      -0.001265076846134968,
+      -0.000010170957923269779
      ],
-     "paired": 3577,
+     "paired": 3602,
      "protected": {
       "contributors": {
-       "challenger": 0.1721743371162278,
-       "champion": 0.17344407633223663,
-       "n": 1824
+       "challenger": 0.17183503017944507,
+       "champion": 0.17309441263186492,
+       "n": 1839
       },
       "highTd": {
        "challenger": 0.20378311765957444,
@@ -92,16 +93,16 @@
        "n": 188
       },
       "teamCalls": {
-       "challenger": 0.22622061396153834,
-       "champion": 0.2271576823846153,
-       "n": 260
+       "challenger": 0.2260449422900762,
+       "champion": 0.22697485751908386,
+       "n": 262
       }
      }
     },
     "monitor": {
-     "games": 134,
+     "games": 135,
      "moved": 0,
-     "n": 3577,
+     "n": 3602,
      "withDrives_vs_blend": {
       "dBrier": 0,
       "dBrierCI": [
@@ -113,22 +114,22 @@
        0,
        0
       ],
-      "games": 134,
-      "n": 3577
+      "games": 135,
+      "n": 3602
      },
      "withDrives_vs_model": {
-      "dBrier": -0.639,
+      "dBrier": -0.635,
       "dBrierCI": [
-       -1.282,
-       0.053
+       -1.25,
+       -0.004
       ],
-      "dLogLoss": -1.634,
+      "dLogLoss": -1.623,
       "dLogLossCI": [
-       -3.755,
-       0.463
+       -3.699,
+       0.351
       ],
-      "games": 134,
-      "n": 3577
+      "games": 135,
+      "n": 3602
      }
     },
     "promote": true,
@@ -143,15 +144,15 @@
   "partial": [],
   "season": 2026,
   "steps": [
-   "lessons for weeks 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16",
+   "lessons for weeks 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17",
    "saved 16 pregame frames, 0 skipped",
-   "outcomes inserted 0, revised 0, unchanged 5176",
+   "outcomes inserted 0, revised 0, unchanged 5207",
    "validation updated"
   ],
   "week": 18
  },
- "finished_at": "2027-01-01T03:28:48.130Z",
+ "finished_at": "2027-01-01T04:56:02.164Z",
  "kind": "refresh",
- "started_at": "2027-01-01T03:28:38.403Z",
+ "started_at": "2027-01-01T04:55:49.378Z",
  "status": "success"
 }
