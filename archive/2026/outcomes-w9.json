@@ -15876,7 +15876,7 @@
   "version": 1
  },
  "2026_09_NYG_PHI|3048": {
-  "fingerprint": "7ceb5f547277bb8f44ee028b",
+  "fingerprint": "544985d02ee95cdb55276871",
   "gameId": "2026_09_NYG_PHI",
   "gsis": "00-0031484",
   "history": [
@@ -15917,6 +15917,44 @@
      "td": 0
     },
     "version": 1
+   },
+   {
+    "fingerprint": "7ceb5f547277bb8f44ee028b",
+    "payload": {
+     "att": 0,
+     "carries": 0,
+     "passTd": 0,
+     "passYd": 0,
+     "rec": 0,
+     "recYd": 0,
+     "rushYd": 0,
+     "source": "sleeper",
+     "spotKnown": true,
+     "spotLooks": {
+      "r0": 0,
+      "r1": 0,
+      "r2": 0,
+      "r3": 0,
+      "t0": 0,
+      "t1": 0,
+      "t2": 0,
+      "t3": 0
+     },
+     "spotTd": {
+      "r0": 0,
+      "r1": 0,
+      "r2": 0,
+      "r3": 0,
+      "t0": 0,
+      "t1": 0,
+      "t2": 0,
+      "t3": 0
+     },
+     "status": "confirmed-zero",
+     "targets": 1,
+     "td": 0
+    },
+    "version": 2
    }
   ],
   "payload": {
@@ -15927,14 +15965,14 @@
    "rec": 0,
    "recYd": 0,
    "rushYd": 0,
-   "source": "sleeper",
+   "source": "nflverse",
    "spotKnown": true,
    "spotLooks": {
     "r0": 0,
     "r1": 0,
     "r2": 0,
     "r3": 0,
-    "t0": 0,
+    "t0": 1,
     "t1": 0,
     "t2": 0,
     "t3": 0
@@ -15954,7 +15992,7 @@
    "td": 0
   },
   "playerId": "3048",
-  "version": 2
+  "version": 3
  },
  "2026_09_NYG_PHI|4314": {
   "fingerprint": "9d8ea0bc47b2e5f33e5acbc8",
@@ -16221,10 +16259,49 @@
   "version": 1
  },
  "2026_09_NYG_PHI|7090": {
-  "fingerprint": "1be01af79a009e1f8077fcec",
+  "fingerprint": "464f9ef50efd6f2c596601be",
   "gameId": "2026_09_NYG_PHI",
   "gsis": "00-0036309",
-  "history": [],
+  "history": [
+   {
+    "fingerprint": "1be01af79a009e1f8077fcec",
+    "payload": {
+     "att": 0,
+     "carries": 1,
+     "passTd": 0,
+     "passYd": 0,
+     "rec": 3,
+     "recYd": 54,
+     "rushYd": -4,
+     "source": "nflverse",
+     "spotKnown": true,
+     "spotLooks": {
+      "r0": 1,
+      "r1": 0,
+      "r2": 0,
+      "r3": 0,
+      "t0": 4,
+      "t1": 0,
+      "t2": 0,
+      "t3": 0
+     },
+     "spotTd": {
+      "r0": 0,
+      "r1": 0,
+      "r2": 0,
+      "r3": 0,
+      "t0": 0,
+      "t1": 0,
+      "t2": 0,
+      "t3": 0
+     },
+     "status": "confirmed-zero",
+     "targets": 4,
+     "td": 0
+    },
+    "version": 1
+   }
+  ],
   "payload": {
    "att": 0,
    "carries": 1,
@@ -16240,7 +16317,7 @@
     "r1": 0,
     "r2": 0,
     "r3": 0,
-    "t0": 4,
+    "t0": 3,
     "t1": 0,
     "t2": 0,
     "t3": 0
@@ -16256,11 +16333,11 @@
     "t3": 0
    },
    "status": "confirmed-zero",
-   "targets": 4,
+   "targets": 3,
    "td": 0
   },
   "playerId": "7090",
-  "version": 1
+  "version": 2
  },
  "2026_09_NYG_PHI|7149": {
   "fingerprint": "94c80c571a9d0835e69e9624",
